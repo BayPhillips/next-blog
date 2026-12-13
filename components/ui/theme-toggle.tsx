@@ -6,13 +6,16 @@ import { useTheme } from "next-themes"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
+// No-op subscription; used only to read the mounted state without setState-in-effect.
+const emptySubscribe = () => () => {}
+
 export function ThemeToggle({ className }: { className?: string }) {
   const { setTheme, resolvedTheme } = useTheme()
-  const [mounted, setMounted] = React.useState(false)
-
-  React.useEffect(() => {
-    setMounted(true)
-  }, [])
+  const mounted = React.useSyncExternalStore(
+    emptySubscribe,
+    () => true, // client
+    () => false, // server
+  )
 
   if (!mounted) {
     return (

@@ -3,6 +3,7 @@
 import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
+  testDir: './tests/e2e', // keep Jest unit tests in __tests__/ out of the Playwright run
   webServer: {
     command: 'npm run dev', // Command to start your Next.js development server
     port: 3000,             // Port the server runs on

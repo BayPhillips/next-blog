@@ -5,17 +5,19 @@ import PortableText from "@/app/(blog)/components/portable-text"
 import { PortableTextBlock } from 'next-sanity'
 
 import {
-  Github,
-  Twitter,
-  Linkedin,
-  Instagram,
-  Youtube,
-  Facebook,
-  Twitch,
   Mail,
   ArrowUpRight,
   Link as LinkIcon,
 } from "lucide-react"
+import {
+  GithubIcon,
+  TwitterXIcon,
+  LinkedinIcon,
+  InstagramIcon,
+  YoutubeIcon,
+  FacebookIcon,
+  TwitchIcon,
+} from "@/components/ui/brand-icons"
 
 interface SocialLink {
   _key: string
@@ -39,13 +41,13 @@ interface ContactData {
 }
 
 const platformConfig: Record<string, { icon: React.ElementType; label: string; color: string }> = {
-  github:    { icon: Github,    label: "GitHub",       color: "hover:border-foreground" },
-  twitter:   { icon: Twitter,   label: "Twitter / X",  color: "hover:border-[#1DA1F2]" },
-  linkedin:  { icon: Linkedin,  label: "LinkedIn",     color: "hover:border-[#0A66C2]" },
-  instagram: { icon: Instagram, label: "Instagram",    color: "hover:border-[#E1306C]" },
-  youtube:   { icon: Youtube,   label: "YouTube",      color: "hover:border-[#FF0000]" },
-  facebook:  { icon: Facebook,  label: "Facebook",     color: "hover:border-[#1877F2]" },
-  twitch:    { icon: Twitch,    label: "Twitch",       color: "hover:border-[#9146FF]" },
+  github:    { icon: GithubIcon,    label: "GitHub",       color: "hover:border-foreground" },
+  twitter:   { icon: TwitterXIcon,  label: "Twitter / X",  color: "hover:border-foreground" },
+  linkedin:  { icon: LinkedinIcon,  label: "LinkedIn",     color: "hover:border-[#0A66C2]" },
+  instagram: { icon: InstagramIcon, label: "Instagram",    color: "hover:border-[#E1306C]" },
+  youtube:   { icon: YoutubeIcon,   label: "YouTube",      color: "hover:border-[#FF0000]" },
+  facebook:  { icon: FacebookIcon,  label: "Facebook",     color: "hover:border-[#1877F2]" },
+  twitch:    { icon: TwitchIcon,    label: "Twitch",       color: "hover:border-[#9146FF]" },
   bluesky:   { icon: LinkIcon,  label: "Bluesky",      color: "hover:border-[#0085FF]" },
   threads:   { icon: LinkIcon,  label: "Threads",      color: "hover:border-foreground" },
   tiktok:    { icon: LinkIcon,  label: "TikTok",       color: "hover:border-foreground" },
