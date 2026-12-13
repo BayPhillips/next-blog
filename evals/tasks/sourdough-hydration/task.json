@@ -1,0 +1,7 @@
+{
+  "title": "Show dough hydration in the sourdough calculator",
+  "difficulty": "hard",
+  "timeoutSec": 900,
+  "prompt": "Add a hydration readout to the sourdough calculator in `components/sourdough-calculator.tsx`.\n\n- Assume the starter is 100% hydration (equal parts flour and water by weight), so total hydration = (water% + starter% / 2) / (flour% + starter% / 2) × 100.\n- Find the ingredients by their `_key` (`flour`, `water`, `starter`). Custom ingredients don't affect hydration.\n- Show it in the Loaf Configuration summary, next to \"Total dough needed\" and \"Flour required\", as `Hydration: 72.7%` (one decimal place).\n- Put `data-testid=\"hydration\"` on the element that contains the value (e.g. `72.7%`).\n- It must update live as ingredient percentages change.\n- If flour% + starter% / 2 is 0, show `—` instead of a number.",
+  "checks": ["hidden", "tests", "typecheck", "lint"]
+}

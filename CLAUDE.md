@@ -31,6 +31,12 @@ npm run perf:prod        # Lighthouse CI against https://www.bayphillips.com
 ```
 See `docs/performance.md`. CI audits every Vercel preview and comments a comparison with production on the PR.
 
+### Evals
+```bash
+npm run eval -- --list   # Compare coding models on repo tasks (see evals/README.md)
+```
+Tasks live in `evals/tasks/<id>/` (prompt, hidden tests, reference solution). `evals/` is excluded from the app's tsconfig, jest and eslint.
+
 ### Sanity
 ```bash
 npm run typegen          # Generate TypeScript types from Sanity schemas

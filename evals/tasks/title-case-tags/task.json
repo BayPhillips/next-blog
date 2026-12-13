@@ -1,0 +1,7 @@
+{
+  "title": "Make toTitleCase() handle tag slugs and minor words",
+  "difficulty": "medium",
+  "timeoutSec": 600,
+  "prompt": "Tag pages call `toTitleCase(tag)` (in `lib/utils.ts`) with the raw tag from the URL, which is often kebab-case or snake_case (e.g. `machine-learning`, `building_with_ai`), so headings come out wrong. Update `toTitleCase` so that:\n\n- Hyphens, underscores and runs of whitespace all separate words. Output words are joined by single spaces, with no leading or trailing whitespace.\n- Each word is capitalized: first letter upper case, the rest lower case.\n- Minor words (a, an, and, as, at, but, by, for, in, of, on, or, the, to, with) stay lower case unless they are the first or last word.\n- The existing overrides (AI, Next.js, ReflexAI) still apply, in any position.\n\nKeep the function's signature unchanged.",
+  "checks": ["hidden", "tests", "typecheck", "lint"]
+}

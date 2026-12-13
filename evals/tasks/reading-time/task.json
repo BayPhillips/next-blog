@@ -1,0 +1,7 @@
+{
+  "title": "Add a readingTime() utility",
+  "difficulty": "easy",
+  "timeoutSec": 600,
+  "prompt": "Add and export a function `readingTime(text: string, wordsPerMinute = 200): number` in `lib/utils.ts` that returns the estimated reading time of `text` in whole minutes.\n\n- A word is any run of non-whitespace characters.\n- Round up to the nearest whole minute.\n- Empty or whitespace-only text returns 0; any other text returns at least 1.\n- Throw a `RangeError` if `wordsPerMinute` is not a positive, finite number.",
+  "checks": ["hidden", "tests", "typecheck", "lint"]
+}

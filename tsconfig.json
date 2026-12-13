@@ -44,7 +44,8 @@
   ],
   "exclude": [
     "node_modules",
-    "jest.config.ts"
+    "jest.config.ts",
+    "evals"
   ],
   "typeRoots": [
     "./node_modules/@types",

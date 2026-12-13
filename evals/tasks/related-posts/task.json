@@ -1,0 +1,7 @@
+{
+  "title": "Related posts by shared tags, replacing 'More articles'",
+  "difficulty": "hard",
+  "timeoutSec": 1200,
+  "prompt": "On post pages, the \"More articles\" section (`MorePosts` in `app/(blog)/posts/[slug]/page.tsx`) shows the latest posts, whether or not they're related to the one being read. Replace it with related posts:\n\n1. Add `relatedPostsQuery` to `sanity/lib/queries.ts`. It takes params `$id` (the current post's `_id`), `$tags` (the current post's tags) and `$limit`. It returns up to `$limit` other posts that have a slug and share at least one tag. Order them by the number of shared tags (most first), then by date (newest first). Return the same fields as the other post list queries (`postFields`).\n2. Create `lib/related-posts.ts` exporting `getRelatedPosts(post: { _id: string; tags?: string[] | null }, limit = 3)`. Fetch with `sanityFetch` from `@/sanity/lib/fetch`. If fewer than `limit` posts are related (including when the post has no tags), fill the remaining slots with the newest other posts that have a slug, with no duplicates. Never include the current post.\n3. Create `components/related-posts.tsx` exporting `RelatedPosts({ posts })`. It renders an `h2` reading \"Related posts\" and a `PostCard` for each post, or nothing at all when `posts` is empty.\n4. On the post page, remove `MorePosts` and the \"More articles\" heading, and show `RelatedPosts` with 3 posts from `getRelatedPosts` instead.",
+  "checks": ["hidden", "tests", "typecheck", "lint"]
+}
