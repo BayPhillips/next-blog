@@ -8,6 +8,7 @@
     { "id": "deepseek-v4.1-flash", "agent": "opencode", "model": "opencode/deepseek-v4.1-flash-free" },
     { "id": "qwen3-coder-30b-lmstudio", "agent": "opencode", "model": "lmstudio/qwen/qwen3-coder-30b" },
     { "id": "qwen4-35b-a3b-mlx", "agent": "opencode", "model": "mlx-serve/Qwen4-35B-A3B-MLX-Serve-8bit" },
+    { "id": "qwen3.8-flash-next-mlx", "agent": "opencode", "model": "mlx-serve/ddalcu/Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-4.7bpw" },
     { "id": "devstral-small-2-ollama", "agent": "opencode", "model": "ollama/devstral-small-2:latest" },
 
     { "id": "noop", "agent": "noop", "model": "-", "note": "harness check: should fail every task" },
