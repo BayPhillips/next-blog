@@ -14,8 +14,8 @@ describe('toTitleCase', () => {
     expect(toTitleCase('a')).toBe('A')
   })
 
-  it('normalizes case and whitespace', () => {
-    expect(toTitleCase('  hello   WORLD  ')).toBe('Hello World')
+  it('normalizes whitespace', () => {
+    expect(toTitleCase('  hello   world  ')).toBe('Hello World')
     expect(toTitleCase('')).toBe('')
   })
 

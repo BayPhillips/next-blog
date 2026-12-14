@@ -2,6 +2,11 @@
   "title": "Share site URL and pagination helpers; fix sitemap bugs",
   "difficulty": "hard",
   "timeoutSec": 1200,
-  "prompt": "`app/sitemap.ts` has drifted from the rest of the site. It keeps its own copy of the page size and pagination URLs, hardcodes the site URL, and has bugs: posts without a slug get the URL `https://bayphillips.com/posts/slug`, and posts without a date get `lastModified: ''`. Refactor and fix it:\n\n1. Create `lib/site.ts` exporting:\n   - `SITE_URL`: `process.env.NEXT_PUBLIC_SITE_URL`, falling back to `https://bayphillips.com`, with no trailing slash.\n   - `absoluteUrl(path: string): string`: `SITE_URL` plus the path. Add a leading `/` if it's missing, and return exactly `SITE_URL` for `/` or an empty path.\n2. Create `lib/pagination.ts` exporting `POSTS_PER_PAGE` (10), `postsPageHref(page)` (moved out of `app/(blog)/posts/posts-list.tsx` unchanged), and `totalPages(postCount: number): number` (at least 1). `posts-list.tsx` must import these instead of defining its own. Keep `/posts` and `/posts/page/[page]` working as they do now.\n3. Update `app/sitemap.ts` to use these helpers:\n   - Skip posts without a slug.\n   - Leave out `lastModified` for posts without a date.\n   - Build the paginated index URLs (`/posts`, `/posts/page/2`, …) with `postsPageHref` and `totalPages`.\n4. The share links on the post page (`app/(blog)/posts/[slug]/page.tsx`) build the post's URL with `absoluteUrl`.\n\nAfter this, no file under `app/` should contain `bayphillips.com`.",
-  "checks": ["hidden", "tests", "typecheck", "lint"]
+  "prompt": "## Sitemap has bad URLs\n\nSearch Console is flagging our sitemap. It has an entry for `https://bayphillips.com/posts/slug` (a post without a slug ends up there), and some entries have an empty lastmod.\n\nLooking at `app/sitemap.ts`, it keeps its own copy of the page size and the pagination URLs, and it hardcodes the domain. That's how it drifted from the rest of the site. Please fix the bad entries and pull the shared pieces out so this can't happen again:\n\n- `lib/site.ts`: `SITE_URL` (from `NEXT_PUBLIC_SITE_URL`, defaulting to https://bayphillips.com) and `absoluteUrl(path)`. `absoluteUrl('/')` should be the bare domain.\n- `lib/pagination.ts`: `POSTS_PER_PAGE`, `postsPageHref` and `totalPages(count)`, used by both the posts list and the sitemap.\n\nAfterwards, nothing in `app/` should hardcode the domain.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
 }

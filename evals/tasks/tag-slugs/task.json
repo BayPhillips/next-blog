@@ -2,6 +2,11 @@
   "title": "Clean tag URLs: slugify tags across links, tag pages and the sitemap",
   "difficulty": "hard",
   "timeoutSec": 1200,
-  "prompt": "Tags are free text in Sanity (e.g. \"Machine Learning\", \"Next.js\", \"AI\"), and tag links use the raw text, so URLs come out as `/tags/Machine%20Learning` and `/tags/Next.js`. Switch to clean slugs everywhere:\n\n1. Create `lib/tags.ts` exporting:\n   - `tagSlug(tag: string): string`: lower case; every run of characters other than a-z and 0-9 becomes a single hyphen; no leading or trailing hyphens. So \"Machine Learning\" → `machine-learning`, \"Next.js\" → `next-js`, \"  AI & ML \" → `ai-ml`.\n   - `tagHref(tag: string): string`, returning `/tags/<slug>`.\n2. `PostTags` (`app/(blog)/components/post-tags.tsx`) links each tag to `tagHref(tag)`. The visible text stays the original tag.\n3. The tag page (`app/(blog)/tags/[tag]/page.tsx`) now receives a slug. Find the tag whose slug matches among all tags (`tagsQuery`), then show that tag's posts. Unknown slugs call `notFound()`.\n   - The page heading shows the original tag text (e.g. \"Machine Learning posts\"), and the metadata title is `Posts tagged with \"Machine Learning\"`.\n   - `generateStaticParams` returns slugs: `{ tag: \"machine-learning\" }`.\n4. The sitemap (`app/sitemap.ts`) adds an entry for every tag page, e.g. `https://bayphillips.com/tags/machine-learning`.",
-  "checks": ["hidden", "tests", "typecheck", "lint"]
+  "prompt": "## Tag URLs are ugly, and some break\n\nTag links use the raw tag text, so we end up with URLs like `/tags/Machine%20Learning` and `/tags/Next.js`. Let's use proper slugs: `/tags/machine-learning`, `/tags/next-js` (lower case, and any run of characters that aren't letters or digits becomes one hyphen).\n\n- Tag pages should still show the real tag name: the heading should read \"Machine Learning posts\" and the page title `Posts tagged with \"Machine Learning\"`.\n- Unknown slugs should 404.\n- Tag pages are missing from the sitemap, so add them while you're in there.\n\nPlease put the helpers in `lib/tags.ts` as `tagSlug(tag)` and `tagHref(tag)`, so other code can link to tags the same way.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
 }

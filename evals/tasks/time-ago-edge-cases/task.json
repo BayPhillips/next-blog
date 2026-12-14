@@ -2,6 +2,11 @@
   "title": "Fix timeAgo() for invalid and future dates",
   "difficulty": "medium",
   "timeoutSec": 600,
-  "prompt": "Users have reported two bugs in `timeAgo` in `lib/date-utils.ts`:\n\n1. Invalid date strings (e.g. `\"not a date\"`) render as \"just now\". They should return \"Invalid date\".\n2. Dates in the future also render as \"just now\". They should read like \"in 1 day\" or \"in 3 hours\", with the same units and pluralization as past dates.\n\nFix both. Past dates must keep working exactly as they do today (e.g. \"1 day ago\", \"2 weeks ago\"), and anything less than a second away in either direction is still \"just now\".",
-  "checks": ["hidden", "tests", "typecheck", "lint"]
+  "prompt": "## timeAgo says \"just now\" for scheduled posts and bad dates\n\n`timeAgo` (lib/date-utils.ts) returns \"just now\" for any date in the future, so scheduled posts look like they were just published. It also returns \"just now\" for strings that aren't dates at all.\n\nFuture dates should read naturally, e.g. \"in 3 days\". Bad input should be handled the same way the other date formatting in the codebase handles it. Past dates are fine as they are.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
 }

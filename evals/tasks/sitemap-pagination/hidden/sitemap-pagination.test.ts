@@ -19,9 +19,8 @@ describe('lib/site', () => {
 
   it('builds absolute URLs', () => {
     expect(absoluteUrl('/about')).toBe('https://bayphillips.com/about')
-    expect(absoluteUrl('posts/hello')).toBe('https://bayphillips.com/posts/hello')
+    expect(absoluteUrl('/posts/hello')).toBe('https://bayphillips.com/posts/hello')
     expect(absoluteUrl('/')).toBe('https://bayphillips.com')
-    expect(absoluteUrl('')).toBe('https://bayphillips.com')
   })
 })
 

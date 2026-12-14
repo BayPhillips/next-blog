@@ -2,6 +2,11 @@
   "title": "Add a readingTime() utility",
   "difficulty": "easy",
   "timeoutSec": 600,
-  "prompt": "Add and export a function `readingTime(text: string, wordsPerMinute = 200): number` in `lib/utils.ts` that returns the estimated reading time of `text` in whole minutes.\n\n- A word is any run of non-whitespace characters.\n- Round up to the nearest whole minute.\n- Empty or whitespace-only text returns 0; any other text returns at least 1.\n- Throw a `RangeError` if `wordsPerMinute` is not a positive, finite number.",
-  "checks": ["hidden", "tests", "typecheck", "lint"]
+  "prompt": "## Add a reading-time helper\n\nWe want to show \"N min read\" on post cards, but the only estimate we have is calculated inside the GROQ post query, so nothing else can reuse it.\n\nCan we get a `readingTime(text, wordsPerMinute = 200)` helper in `lib/utils.ts` that returns whole minutes? Round up (a 201-word post is a 2 minute read at 200 wpm), but an empty post should be 0, not 1. A nonsense words-per-minute value should throw instead of quietly returning Infinity or NaN.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
 }

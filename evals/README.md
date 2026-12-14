@@ -53,7 +53,7 @@ Put ids in `default` to run them when `--models` is left out.
 
 Create `tasks/<id>/` with:
 
-- `task.json`: `title`, `difficulty`, `prompt`, optional `timeoutSec` (default 600), and
+- `task.json`: `title`, `difficulty`, `prompt` (written as an issue; see below), optional `timeoutSec` (default 600), and
   `checks` (default `["hidden", "tests", "typecheck", "lint"]`). A check is a preset name from
   `lib/checks.mjs` or a custom `{ "name", "cmd", "weight", "timeoutSec" }` run from the sandbox root.
 - `hidden/`: test files copied to `__tests__/__eval__/` after the agent finishes. Import code by
@@ -78,9 +78,15 @@ use `.cjs`, `.mjs` or `.json`, because jest treats any `.ts` or `.js` file under
 Then check that the task works: `npm run eval -- --models noop,reference --tasks <id>`.
 The `noop` run must fail `hidden` and the `reference` run must pass everything.
 
-Write prompts the way you'd write an issue, but pin down anything the hidden tests depend on
-(names, exact strings, `data-testid`s). A test that fails a sensible solution measures the
-prompt, not the model.
+Write prompts as GitHub issues: the symptom, a user's view, an example or two. Don't write a
+step-by-step spec. The agent should have to find the right files and make the design calls. The
+prompt names only what the hidden tests import (module paths, exports, `data-testid`s), plus any
+exact output they check that the agent couldn't work out from the codebase. Everything else is
+for the agent to discover. For example, `time-ago-edge-cases` expects `'Invalid date'` because
+`formatDate` already returns it.
+
+If a test would fail a sensible solution that the issue allows, relax the test rather than spell
+out the detail in the prompt. Otherwise you're measuring the prompt, not the model.
 
 ## Adding an agent
 

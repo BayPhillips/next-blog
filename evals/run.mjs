@@ -46,12 +46,12 @@ if (opts.help) {
 }
 
 const PREAMBLE = `You are working in the repository in the current directory: a Next.js + TypeScript blog.
-Complete the task below by editing files in this directory.
+Resolve the issue below by editing files in this directory.
 - Dependencies are already installed. Do not install, upgrade or remove packages.
 - Don't ask clarifying questions; make reasonable assumptions and finish the task.
 - Stop when you are done.
 
-Task:
+Issue:
 `
 
 async function loadTasks() {
