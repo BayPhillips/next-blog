@@ -1,0 +1,326 @@
+[
+ {
+  "_id": "p01",
+  "_type": "post",
+  "title": "Shipping with AI agents",
+  "excerpt": "Excerpt for Shipping with AI agents.",
+  "slug": {
+   "_type": "slug",
+   "current": "shipping-with-ai-agents"
+  },
+  "date": "2026-11-20",
+  "_updatedAt": "2026-11-20T12:00:00Z",
+  "tags": [
+   "AI",
+   "Next.js"
+  ]
+ },
+ {
+  "_id": "p02",
+  "_type": "post",
+  "title": "Sourdough at altitude",
+  "excerpt": "Excerpt for Sourdough at altitude.",
+  "slug": {
+   "_type": "slug",
+   "current": "sourdough-at-altitude"
+  },
+  "date": "2026-11-02",
+  "_updatedAt": "2026-11-02T12:00:00Z",
+  "tags": [
+   "Sourdough"
+  ]
+ },
+ {
+  "_id": "p03",
+  "_type": "post",
+  "title": "Typed GROQ in practice",
+  "excerpt": "Excerpt for Typed GROQ in practice.",
+  "slug": {
+   "_type": "slug",
+   "current": "typed-groq-in-practice"
+  },
+  "date": "2026-10-15",
+  "_updatedAt": "2026-10-15T12:00:00Z",
+  "tags": [
+   "Sanity",
+   "Next.js"
+  ]
+ },
+ {
+  "_id": "p04",
+  "_type": "post",
+  "title": "Evaluating coding models",
+  "excerpt": "Excerpt for Evaluating coding models.",
+  "slug": {
+   "_type": "slug",
+   "current": "evaluating-coding-models"
+  },
+  "date": "2026-09-30",
+  "_updatedAt": "2026-09-30T12:00:00Z",
+  "tags": [
+   "AI",
+   "Machine Learning"
+  ]
+ },
+ {
+  "_id": "p05",
+  "_type": "post",
+  "title": "A post with no slug",
+  "excerpt": "Excerpt for A post with no slug.",
+  "date": "2026-09-10",
+  "_updatedAt": "2026-09-10T12:00:00Z",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "_id": "p06",
+  "_type": "post",
+  "title": "Leaving big tech",
+  "excerpt": "Excerpt for Leaving big tech.",
+  "slug": {
+   "_type": "slug",
+   "current": "leaving-big-tech"
+  },
+  "date": "2026-08-21",
+  "_updatedAt": "2026-08-21T12:00:00Z",
+  "tags": [
+   "Career"
+  ]
+ },
+ {
+  "_id": "p07",
+  "_type": "post",
+  "title": "Notes on mentoring",
+  "excerpt": "Excerpt for Notes on mentoring.",
+  "slug": {
+   "_type": "slug",
+   "current": "notes-on-mentoring"
+  },
+  "tags": [
+   "Career"
+  ],
+  "date": "2026-08-01",
+  "_updatedAt": "2026-08-01T12:00:00Z"
+ },
+ {
+  "_id": "p08",
+  "_type": "post",
+  "title": "Fine-tuning small models",
+  "excerpt": "Excerpt for Fine-tuning small models.",
+  "slug": {
+   "_type": "slug",
+   "current": "fine-tuning-small-models"
+  },
+  "date": "2026-07-04",
+  "_updatedAt": "2026-07-04T12:00:00Z",
+  "tags": [
+   "Machine Learning",
+   "AI"
+  ]
+ },
+ {
+  "_id": "p09",
+  "_type": "post",
+  "title": "Hydration math",
+  "excerpt": "Excerpt for Hydration math.",
+  "slug": {
+   "_type": "slug",
+   "current": "hydration-math"
+  },
+  "date": "2026-06-12",
+  "_updatedAt": "2026-06-12T12:00:00Z",
+  "tags": [
+   "Sourdough"
+  ]
+ },
+ {
+  "_id": "p10",
+  "_type": "post",
+  "title": "Portable Text tricks",
+  "excerpt": "Excerpt for Portable Text tricks.",
+  "slug": {
+   "_type": "slug",
+   "current": "portable-text-tricks"
+  },
+  "date": "2026-05-20",
+  "_updatedAt": "2026-05-20T12:00:00Z",
+  "tags": [
+   "Sanity"
+  ]
+ },
+ {
+  "_id": "p11",
+  "_type": "post",
+  "title": "Weekly notes 11",
+  "excerpt": "Excerpt for Weekly notes 11.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-11"
+  },
+  "date": "2026-04-18",
+  "_updatedAt": "2026-04-18T12:00:00Z"
+ },
+ {
+  "_id": "p12",
+  "_type": "post",
+  "title": "Next.js and AI in production",
+  "excerpt": "Excerpt for Next.js and AI in production.",
+  "slug": {
+   "_type": "slug",
+   "current": "nextjs-and-ai-in-production"
+  },
+  "date": "2026-03-28",
+  "_updatedAt": "2026-03-28T12:00:00Z",
+  "tags": [
+   "Next.js",
+   "AI"
+  ]
+ },
+ {
+  "_id": "p13",
+  "_type": "post",
+  "title": "Weekly notes 13",
+  "excerpt": "Excerpt for Weekly notes 13.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-13"
+  },
+  "date": "2025-12-06",
+  "_updatedAt": "2025-12-06T12:00:00Z"
+ },
+ {
+  "_id": "p14",
+  "_type": "post",
+  "title": "Weekly notes 14",
+  "excerpt": "Excerpt for Weekly notes 14.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-14"
+  },
+  "date": "2025-11-07",
+  "_updatedAt": "2025-11-07T12:00:00Z"
+ },
+ {
+  "_id": "p15",
+  "_type": "post",
+  "title": "Weekly notes 15",
+  "excerpt": "Excerpt for Weekly notes 15.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-15"
+  },
+  "date": "2025-10-08",
+  "_updatedAt": "2025-10-08T12:00:00Z",
+  "tags": [
+   "Career"
+  ]
+ },
+ {
+  "_id": "p16",
+  "_type": "post",
+  "title": "Weekly notes 16",
+  "excerpt": "Excerpt for Weekly notes 16.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-16"
+  },
+  "date": "2025-09-01",
+  "_updatedAt": "2025-09-01T12:00:00Z"
+ },
+ {
+  "_id": "p17",
+  "_type": "post",
+  "title": "Weekly notes 17",
+  "excerpt": "Excerpt for Weekly notes 17.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-17"
+  },
+  "date": "2025-08-02",
+  "_updatedAt": "2025-08-02T12:00:00Z"
+ },
+ {
+  "_id": "p18",
+  "_type": "post",
+  "title": "Weekly notes 18",
+  "excerpt": "Excerpt for Weekly notes 18.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-18"
+  },
+  "date": "2025-07-03",
+  "_updatedAt": "2025-07-03T12:00:00Z",
+  "tags": [
+   "Career"
+  ]
+ },
+ {
+  "_id": "p19",
+  "_type": "post",
+  "title": "Weekly notes 19",
+  "excerpt": "Excerpt for Weekly notes 19.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-19"
+  },
+  "date": "2025-06-04",
+  "_updatedAt": "2025-06-04T12:00:00Z"
+ },
+ {
+  "_id": "p20",
+  "_type": "post",
+  "title": "Weekly notes 20",
+  "excerpt": "Excerpt for Weekly notes 20.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-20"
+  },
+  "date": "2025-05-05",
+  "_updatedAt": "2025-05-05T12:00:00Z"
+ },
+ {
+  "_id": "p21",
+  "_type": "post",
+  "title": "Weekly notes 21",
+  "excerpt": "Excerpt for Weekly notes 21.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-21"
+  },
+  "date": "2025-04-06",
+  "_updatedAt": "2025-04-06T12:00:00Z",
+  "tags": [
+   "Career"
+  ]
+ },
+ {
+  "_id": "p22",
+  "_type": "post",
+  "title": "Weekly notes 22",
+  "excerpt": "Excerpt for Weekly notes 22.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-22"
+  },
+  "date": "2025-03-07",
+  "_updatedAt": "2025-03-07T12:00:00Z"
+ },
+ {
+  "_id": "p23",
+  "_type": "post",
+  "title": "Weekly notes 23",
+  "excerpt": "Excerpt for Weekly notes 23.",
+  "slug": {
+   "_type": "slug",
+   "current": "weekly-notes-23"
+  },
+  "date": "2025-02-08",
+  "_updatedAt": "2025-02-08T12:00:00Z"
+ },
+ {
+  "_id": "settings",
+  "_type": "settings",
+  "title": "Bay Phillips"
+ }
+]

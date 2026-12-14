@@ -1,0 +1,12 @@
+{
+  "title": "Clean tag URLs: slugify tags across links, tag pages and the sitemap",
+  "difficulty": "hard",
+  "timeoutSec": 1200,
+  "prompt": "## Tag URLs are ugly, and some break\n\nTag links use the raw tag text, so we end up with URLs like `/tags/Machine%20Learning` and `/tags/Next.js`. Let's use proper slugs: `/tags/machine-learning`, `/tags/next-js` (lower case, and any run of characters that aren't letters or digits becomes one hyphen).\n\n- Tag pages should still show the real tag name: the heading should read \"Machine Learning posts\" and the page title `Posts tagged with \"Machine Learning\"`.\n- Unknown slugs should 404.\n- Tag pages are missing from the sitemap, so add them while you're in there.\n\nPlease put the helpers in `lib/tags.ts` as `tagSlug(tag)` and `tagHref(tag)`, so other code can link to tags the same way.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
+}

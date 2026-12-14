@@ -1,0 +1,12 @@
+{
+  "title": "Fix timeAgo() for invalid and future dates",
+  "difficulty": "medium",
+  "timeoutSec": 600,
+  "prompt": "## timeAgo says \"just now\" for scheduled posts and bad dates\n\n`timeAgo` (lib/date-utils.ts) returns \"just now\" for any date in the future, so scheduled posts look like they were just published. It also returns \"just now\" for strings that aren't dates at all.\n\nFuture dates should read naturally, e.g. \"in 3 days\". Bad input should be handled the same way the other date formatting in the codebase handles it. Past dates are fine as they are.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
+}

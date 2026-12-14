@@ -48,3 +48,6 @@ public/studio/static
 
 # lighthouse ci
 /.lighthouseci/
+
+# eval results
+/evals/results/

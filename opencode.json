@@ -14,6 +14,33 @@
         "devstral-small-2:latest": {},
         "nemotron-3-nano:latest": {}
       }
+    },
+    "mlx-serve": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "MLX-Serve (local)",
+      "options": {
+        "baseURL": "http://127.0.0.1:11234/v1"
+      },
+      "models": {
+        "Qwen4-35B-A3B-MLX-Serve-8bit": {
+          "name": "Qwen4 35B A3B (8-bit)",
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          }
+        },
+        "ddalcu/Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-4.7bpw": {
+          "name": "Qwen3.8 Flash Next (4.7bpw)",
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          }
+        }
+      }
     }
   }
 }

@@ -1,0 +1,12 @@
+{
+  "title": "Share site URL and pagination helpers; fix sitemap bugs",
+  "difficulty": "hard",
+  "timeoutSec": 1200,
+  "prompt": "## Sitemap has bad URLs\n\nSearch Console is flagging our sitemap. It has an entry for `https://bayphillips.com/posts/slug` (a post without a slug ends up there), and some entries have an empty lastmod.\n\nLooking at `app/sitemap.ts`, it keeps its own copy of the page size and the pagination URLs, and it hardcodes the domain. That's how it drifted from the rest of the site. Please fix the bad entries and pull the shared pieces out so this can't happen again:\n\n- `lib/site.ts`: `SITE_URL` (from `NEXT_PUBLIC_SITE_URL`, defaulting to https://bayphillips.com) and `absoluteUrl(path)`. `absoluteUrl('/')` should be the bare domain.\n- `lib/pagination.ts`: `POSTS_PER_PAGE`, `postsPageHref` and `totalPages(count)`, used by both the posts list and the sitemap.\n\nAfterwards, nothing in `app/` should hardcode the domain.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
+}

@@ -41,6 +41,7 @@ const config = {
   ],
   testPathIgnorePatterns: [
     '<rootDir>/tests/e2e/',
+    '<rootDir>/evals/',
     '<rootDir>/node_modules/',
   ],
 }

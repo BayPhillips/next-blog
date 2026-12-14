@@ -1,0 +1,12 @@
+{
+  "title": "Related posts by shared tags, replacing 'More articles'",
+  "difficulty": "hard",
+  "timeoutSec": 1200,
+  "prompt": "## \"More articles\" should show related posts\n\nThe \"More articles\" section at the bottom of a post just shows the newest posts, which usually have nothing to do with the one you're reading. Replace it with related posts: the posts that share the most tags with the current one (newest first when tied), topped up with the newest posts when there aren't enough related ones. Show three, under a \"Related posts\" heading.\n\nTo fit with the rest of the code:\n- `relatedPostsQuery` in `sanity/lib/queries.ts`, taking `$id`, `$tags` and `$limit`, and returning the same fields as the other post list queries\n- `getRelatedPosts(post, limit = 3)` in `lib/related-posts.ts`\n- a `RelatedPosts({ posts })` component in `components/related-posts.tsx` that renders nothing when there are no posts",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
+}

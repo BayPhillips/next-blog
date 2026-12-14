@@ -1,0 +1,12 @@
+{
+  "title": "Show dough hydration in the sourdough calculator",
+  "difficulty": "hard",
+  "timeoutSec": 900,
+  "prompt": "## Show hydration in the sourdough calculator\n\nWhen I'm adjusting the calculator, the number I actually care about is total dough hydration, and I have to work it out by hand. Can we show it with the loaf summary (next to total dough and flour required)?\n\nIt should count the flour and water in the starter, assuming a 100% hydration starter. Custom ingredients (inclusions and so on) shouldn't count. One decimal place is plenty: the defaults should come out at 72.7%. If there's no flour at all, show a dash (—) instead of a number.\n\nPlease put `data-testid=\"hydration\"` on the element holding the value, so we can test it.",
+  "checks": [
+    "hidden",
+    "tests",
+    "typecheck",
+    "lint"
+  ]
+}
